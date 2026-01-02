@@ -1,0 +1,6 @@
+order_id,client_id,client_name,product,quantity,price,order_date,status,total
+2001,C011,Alice Martin,Mechanical Keyboard,1,79.99,2025-02-01,Completed,79.99
+2002,C002,Sarah Johnson,USB-C Hub,2,24.50,2025-02-02,Completed,49.00
+2003,C003,Michael Brown,Monitor 27-inch,1,219.00,2025-02-03,Pending,219.00
+2004,C001,John Smith,Laptop Sleeve,1,18.99,2025-02-04,Completed,18.99
+2005,C012,David Lee,Webcam,1,45.00,2025-02-05,Cancelled,45.00
